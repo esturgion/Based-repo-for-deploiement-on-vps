@@ -25,9 +25,9 @@ git fetch origin main
 
 git merge --ff-only FETCH_HEAD
 
-docker compose up -d --build
+sudo docker compose up -d --build
 
-docker compose up -d --force-recreate --no-deps nginx
+sudo docker compose up -d --force-recreate --no-deps nginx
 
 api_ready=0
 
